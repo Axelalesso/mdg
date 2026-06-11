@@ -14,7 +14,7 @@ export default function Landing() {
       <Navbar/>
       <div>
       <a
-         href="https://wa.me/5493416599215"
+         href="https://wa.me/5493794861392"
          className="whatsapp-float"
          target="_blank"
       >
