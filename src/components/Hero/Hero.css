@@ -1,0 +1,105 @@
+:root {
+  --font-title: "Raleway", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  --primary: #0f172a;
+  --secondary: #64748b;
+  --accent: #cbab6b;
+}
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  padding: 2rem;
+
+  background-image: url("/img/hero.PNG");
+  background-size: cover;
+  background-position: center;
+
+  color: white;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.65);
+}
+
+.hero-content {
+  position: relative;
+  max-width: 900px;
+  z-index: 2;
+}
+
+.hero-badge {
+  display: inline-block;
+
+  background: rgba(255, 255, 255, 0.15);
+
+  padding: 10px 20px;
+  border-radius: 50px;
+
+  margin-bottom: 1.5rem;
+
+  font-size: 0.9rem;
+  backdrop-filter: blur(10px);
+}
+
+.hero h1 {
+  font-family: var(--font-title);
+  font-size: clamp(2.5rem, 6vw, 5rem);
+  margin-bottom: 1.5rem;
+  line-height: 1.1;
+}
+
+.hero p {
+font-family: var(--font-body);
+  font-size: 1.2rem;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+}
+
+.hero-buttons {
+    font-family: var(--font-body);
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.btn-primary,
+.btn-secondary {
+  text-decoration: none;
+  padding: 14px 30px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-primary {
+  background: #cbab6b;
+  color: white;
+  font-family: var(--font-body);
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+}
+
+.btn-secondary {
+  border: 2px solid white;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background: white;
+  color: #111;
+}

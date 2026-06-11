@@ -1,0 +1,110 @@
+.contacto-section-full {
+  background-color: #1a1a1a; 
+  width: 100%;
+  padding: 100px 20px;
+  display: flex;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.form-wrapper {
+  width: 100%;
+  max-width: 500px; 
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+}
+
+.form-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.form-subtitle {
+  font-size: 14px;
+  color: #888;
+  margin-bottom: 45px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.input-group label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #666;
+  letter-spacing: 1.2px;
+}
+
+.input-group input, 
+.input-group textarea {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #333;
+  color: #fff;
+  padding: 12px 0;
+  font-size: 16px;
+  outline: none;
+  transition: border-bottom 0.3s ease;
+}
+
+.input-group input:focus, 
+.input-group textarea:focus {
+  border-bottom: 1px solid #ffffff;
+}
+
+
+.submit-button {
+  background-color: #ffffff;
+  color: #000000;
+  border: none;
+  padding: 20px;
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 2px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: all 0.3s ease;
+}
+
+.submit-button:hover:not(:disabled) {
+  background-color: #cccccc;
+  transform: translateY(-2px);
+}
+
+.toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 15px 30px;
+  border-radius: 4px;
+  color: white;
+  font-weight: 600;
+  z-index: 2000;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+.toast.success { background-color: #2ecc71; }
+.toast.error { background-color: #e74c3c; }
+
+.contacto-section-full {
+  background-color: #1a1a1a;
+  width: 100%; 
+  padding: 80px 0;
+  display: flex;
+  justify-content: center;
+}
+
+.form-wrapper {
+  width: 90%;
+  max-width: 500px;
+  color: #fff;
+}
