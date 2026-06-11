@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import React, { useState } from 'react';
-import './navbar.css';
+import './Navbar.css';
 import { FaInstagram,FaBars, FaTimes } from "react-icons/fa";
 import { FaWhatsapp } from "react-icons/fa";
 
