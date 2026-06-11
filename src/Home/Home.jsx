@@ -3,7 +3,7 @@ import { FaWhatsapp } from "react-icons/fa";
 import Navbar from "../components/Navbar/Navbar";
 import Footer from "../components/Footer/Footer";
 import Faq from "../components/Faq/Faq";
-import "./home.css"
+import "./Home.css"
 import Hero from "../components/Hero/Hero";
 import Servicios from "../components/Servicios/Servicios";
 import Contacto from "../components/Contact/Contact";
